@@ -1,0 +1,12 @@
+{
+  "gameName": "Frosthaven",
+  "steamFolder": "Frosthaven",
+  "processName": "Frosthaven",
+  "assetsFile": "Frosthaven_Data/resources.assets",
+  "assetName": "I2Languages",
+  "translationFile": "I2Languages.txt",
+  "sourceLanguage": "Japanese",
+  "targetLanguages": ["Chinese Simplified"],
+  "checkLanguage": "English",
+  "doneMessage": "ゲームの設定で言語を「Chinese (Simplified)」にすると日本語で表示されます。"
+}

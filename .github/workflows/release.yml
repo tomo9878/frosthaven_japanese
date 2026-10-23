@@ -23,7 +23,11 @@ jobs:
 
       - name: Create ZIP
         # 配布したいファイル名をここに並べる
-        run: zip -r frosthaven_jp_mod.zip I2Languages.txt README.md
+        # patcher/ の中身（日本語化.exe・patch.json・元に戻す.cmd）は ZIP の直下に入れる
+        run: |
+          mkdir dist
+          cp I2Languages.txt README.md patcher/* dist/
+          cd dist && zip -r ../frosthaven_jp_mod.zip .
 
       - name: Upload to Release
         uses: softprops/action-gh-release@v2
